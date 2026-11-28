@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+.idea/
+.vscode/
+*.swp
+
+# Local release artifacts (do not publish ZIPs with possible leftovers)
+releases/
+*.zip
+
+# Secrets / local env (never commit)
+.env
+.env.*
+*.pem
+*.key
+credentials.*
+secrets.*

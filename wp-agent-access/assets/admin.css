@@ -1,0 +1,102 @@
+.wpaa-wrap {
+  max-width: 960px;
+}
+
+.wpaa-lead {
+  font-size: 14px;
+  color: #50575e;
+  margin-bottom: 1.25rem;
+}
+
+.wpaa-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 782px) {
+  .wpaa-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.wpaa-card {
+  background: #fff;
+  border: 1px solid #c3c4c7;
+  border-radius: 4px;
+  padding: 16px 18px 18px;
+  box-shadow: 0 1px 1px rgba(0, 0, 0, 0.04);
+}
+
+.wpaa-card h2 {
+  margin-top: 0;
+  font-size: 1.1em;
+}
+
+.wpaa-card-wide {
+  margin-bottom: 16px;
+}
+
+.wpaa-toggle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+  font-weight: 600;
+}
+
+.wpaa-key-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 10px 0;
+}
+
+.wpaa-key-box code {
+  display: inline-block;
+  max-width: 100%;
+  padding: 8px 10px;
+  background: #f0f0f1;
+  border-radius: 3px;
+  word-break: break-all;
+  flex: 1 1 240px;
+}
+
+.wpaa-inline-form {
+  margin-top: 12px;
+}
+
+.wpaa-list {
+  margin: 0.5em 0 1em 1.25em;
+  list-style: disc;
+}
+
+.wpaa-rtl .wpaa-list {
+  margin: 0.5em 1.25em 1em 0;
+}
+
+.wpaa-code {
+  background: #1d2327;
+  color: #f0f0f1;
+  padding: 12px 14px;
+  border-radius: 4px;
+  overflow-x: auto;
+  direction: ltr;
+  text-align: left;
+}
+
+.wpaa-danger {
+  border-color: #d63638;
+}
+
+.wpaa-danger h2 {
+  color: #d63638;
+}
+
+.wpaa-copied {
+  color: #00a32a;
+  font-weight: 600;
+  margin-inline-start: 6px;
+}
